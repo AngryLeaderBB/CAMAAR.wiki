@@ -16,7 +16,7 @@
 
 ## Quem ficou responsável por cada funcionalidade?
 
-Nesta segunda etapa foram implementados os testes no cypress, onde cada integrante ficou responsável por um teste. Além disso foram refatorados tais testes (feita pelo Bruno), além de corrigir o bug da questão de múltiplas escolhas dos questionários (Weliton), foi adicionada testes no backend em com o arquivo ```surveys_controllers_spec.rb``` (Weliton e Matheus). 
+Nesta segunda etapa foram implementados os testes no cypress, onde cada integrante ficou responsável por um teste. Além disso foram refatorados tais testes (feita pelo Bruno), além de corrigir o bug da questão de múltiplas escolhas dos questionários (Weliton e Bruno), foi adicionada testes no backend em com o arquivo ```surveys_controllers_spec.rb``` (Weliton e Matheus). 
 
 ## Qual a política de branching utilizada pelo grupo?
 

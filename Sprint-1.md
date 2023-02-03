@@ -1,4 +1,4 @@
-# CAMAAR Grupo 4 - Sprint 1
+# CAMAAR Grupo 4
 Sistema para avaliação de atividades acadêmicas remotas do CIC
 
 ## Grupo Responsável por fazer testes relacionados ao Questionário

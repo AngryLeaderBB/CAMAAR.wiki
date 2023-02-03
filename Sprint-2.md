@@ -1,9 +1,4 @@
-# CAMAAR Grupo 4
-Sistema para avaliação de atividades acadêmicas remotas do CIC
-
-## Grupo Responsável por fazer testes relacionados ao Questionário
-
-## Objetivo do projeto:
+## Objetivo da sprint:
 
 * Criação de teste unitários para o código já implementado no backend
 * Adicionar testes de aceitação no frontend
@@ -21,9 +16,8 @@ Sistema para avaliação de atividades acadêmicas remotas do CIC
 
 ## Quem ficou responsável por cada funcionalidade?
 
-Nesta primeira etapa só houve uma funcionalidade, a criação das histórias de usuário. Nossa equipe se baseou nos arquivos da pasta Survey e tentou refatorar e adicionar mais conteúdo. A ideia original era integrante refatorar cada uma dos .feature, mas com a supervisão do monitor, o arquivo final ```Questionarios.feature``` acabou tendo uma única história de usuário com vários cenários, onde cada aluno contribuiu com cada cenário.
-
+Nesta segunda etapa foram implementados os testes no cypress, onde cada integrante ficou responsável por um teste. Além disso foram refatorados tais testes (feita pelo Bruno), além de corrigir o bug da questão de múltiplas escolhas dos questionários (Weliton), foi adicionada testes no backend em com o arquivo ```surveys_controllers_spec.rb``` (Weliton e Matheus). 
 
 ## Qual a política de branching utilizada pelo grupo?
 
-Pelas mudanças serem simples e rápidas, foi optado por dar commits direto na branch sprint1.
+Foram criados branch separados de acordo com que foram feitas mudanças tanto no backend quanto no frontend.
